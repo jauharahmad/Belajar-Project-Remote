@@ -67,7 +67,7 @@ body {
 }
 
 /* CONTACT SEBAGAI TOMBOL */
-.navbar-premium .navbar-nav .nav-item:last-child .nav-link {
+/*.navbar-premium .navbar-nav .nav-item:last-child .nav-link {
     background: #2563eb;
     color: #ffffff !important;
     border-radius: 8px;
